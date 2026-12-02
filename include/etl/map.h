@@ -50,7 +50,7 @@ SOFTWARE.
 #include <stddef.h>
 
 #include "private/comparator_is_transparent.h"
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 //*****************************************************************************
 ///\defgroup map map
@@ -3179,6 +3179,6 @@ namespace etl
   }
 } // namespace etl
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif

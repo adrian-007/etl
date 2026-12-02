@@ -45,7 +45,7 @@ SOFTWARE.
 #include <limits.h>
 #include <stdint.h>
 
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 namespace etl
 {
@@ -1459,6 +1459,6 @@ namespace etl
   }
 } // namespace etl
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif

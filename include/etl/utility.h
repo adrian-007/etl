@@ -46,6 +46,8 @@ SOFTWARE.
   #endif
 #endif
 
+#include "private/math_macros_push.h"
+
 ///\defgroup utility utility
 ///\ingroup utilities
 
@@ -1409,5 +1411,7 @@ namespace etl
     return static_cast<typename etl::make_signed<T>::type>(value);
   }
 } // namespace etl
+
+#include "private/math_macros_pop.h"
 
 #endif

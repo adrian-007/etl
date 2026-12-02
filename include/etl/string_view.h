@@ -41,7 +41,7 @@ SOFTWARE.
 #include "integral_limits.h"
 #include "iterator.h"
 #include "memory.h"
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 #if ETL_USING_STL && ETL_USING_CPP17
   #include <string_view>
@@ -1027,6 +1027,6 @@ std::basic_ostream<T, std::char_traits<T> >& operator<<(std::basic_ostream<T, st
 }
 #endif
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif

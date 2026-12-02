@@ -36,7 +36,7 @@ SOFTWARE.
 
 #include <limits.h>
 
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 //*****************************************************************************
 ///\defgroup integral_limits integral_limits
@@ -622,6 +622,6 @@ namespace etl
 #endif
 } // namespace etl
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif

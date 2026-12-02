@@ -44,7 +44,7 @@ SOFTWARE.
 #include <limits.h>
 #include <math.h>
 
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 #if defined(ETL_COMPILER_MICROSOFT)
   #pragma warning(push)
@@ -1721,6 +1721,6 @@ namespace etl
   #pragma warning(pop)
 #endif
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif

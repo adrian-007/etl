@@ -30,27 +30,47 @@ SOFTWARE.
 
 // The header include guard has been intentionally omitted.
 // This file is intended to evaluated multiple times by design.
-#ifdef ETL_PUSHED_MIN_MAX
+#ifndef ETL_PUSHED_MATH_MACROS
   #if !defined(ETL_COMPILER_GREEN_HILLS) && !defined(ETL_COMPILER_IAR) && !defined(ETL_COMPILER_TASKING) \
     && (!defined(__GNUC__) || (defined(__GNUC__) && (__GNUC__ > 4 || (__GNUC__ == 4 && __GNUC_MINOR__ >= 6))))
     #if !defined(ETL_COMPILER_ARM5)
-      #pragma pop_macro("min")
-      #pragma pop_macro("max")
-    #else
-      #ifdef ETL_RESTORE_MIN
-        #define min(a, b) ((a) < (b) ? (a) : (b))
-        #undef ETL_RESTORE_MIN
-      #endif
+      #pragma push_macro("min")
+      #pragma push_macro("max")
+      #pragma push_macro("round")
+      #pragma push_macro("abs")
+    #endif
 
-      #ifdef ETL_RESTORE_MAX
-        #define max(a, b) ((a) < (b) ? (b) : (a))
-        #undef ETL_RESTORE_MAX
+    #ifdef min
+      #ifndef ETL_RESTORE_MIN
+        #define ETL_RESTORE_MIN
       #endif
+      #undef min
+    #endif
+
+    #ifdef max
+      #ifndef ETL_RESTORE_MAX
+        #define ETL_RESTORE_MAX
+      #endif
+      #undef max
     #endif
   #endif
 
-  #undef ETL_PUSHED_MIN_MAX
+  #ifdef round
+    #ifndef ETL_RESTORE_ROUND
+      #define ETL_RESTORE_ROUND
+    #endif
+    #undef round
+  #endif
+
+  #ifdef abs
+    #ifndef ETL_RESTORE_ABS
+      #define ETL_RESTORE_ABS
+    #endif
+    #undef abs
+  #endif
+
+  #define ETL_PUSHED_MATH_MACROS
 
 #else
-  #error minmax_pop without matching push
+  #error math_macros_push without matching pop
 #endif

@@ -600,10 +600,10 @@
     <ClInclude Include="..\..\include\etl\bit_stream.h">
       <Filter>ETL\Utilities</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\include\etl\private\minmax_pop.h">
+    <ClInclude Include="..\..\include\etl\private\math_macros_pop.h">
       <Filter>ETL\Private</Filter>
     </ClInclude>
-    <ClInclude Include="..\..\include\etl\private\minmax_push.h">
+    <ClInclude Include="..\..\include\etl\private\math_macros_push.h">
       <Filter>ETL\Private</Filter>
     </ClInclude>
     <ClInclude Include="..\..\include\etl\state_chart.h">

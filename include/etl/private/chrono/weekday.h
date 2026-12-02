@@ -34,6 +34,8 @@ SOFTWARE.
 
 #include <string.h>
 
+#include "../math_macros_push.h"
+
 namespace etl
 {
   namespace chrono
@@ -534,3 +536,5 @@ namespace etl
   };
 #endif
 } // namespace etl
+
+#include "../math_macros_pop.h"

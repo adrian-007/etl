@@ -43,7 +43,7 @@ SOFTWARE.
 
 #include <stddef.h>
 
-#include "minmax_push.h"
+#include "math_macros_push.h"
 
 namespace etl
 {
@@ -865,7 +865,7 @@ namespace etl
   }
 } // namespace etl
 
-#include "minmax_pop.h"
+#include "math_macros_pop.h"
 
 #undef ETL_IN_PVOIDVECTOR
 

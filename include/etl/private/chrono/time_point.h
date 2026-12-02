@@ -32,6 +32,8 @@ SOFTWARE.
   #error DO NOT DIRECTLY INCLUDE THIS FILE. USE CHRONO.H
 #endif
 
+#include "../math_macros_push.h"
+
 namespace etl
 {
   namespace chrono
@@ -372,3 +374,5 @@ namespace etl
     using type = etl::chrono::time_point< TClock, typename etl::common_type<TDuration1, TDuration2>::type>;
   };
 } // namespace etl
+
+#include "../math_macros_pop.h"

@@ -56,6 +56,8 @@ SOFTWARE.
 
 #include "private/dynamic_extent.h"
 
+#include "private/math_macros_push.h"
+
 ///\defgroup span span
 ///\ingroup containers
 
@@ -1552,5 +1554,7 @@ namespace etl
            (Size == etl::dynamic_extent) ? (etl::dynamic_extent) : (Size * sizeof(T)) > (reinterpret_cast<byte*>(s.data()), s.size_bytes());
   }
 } // namespace etl
+
+#include "private/math_macros_pop.h"
 
 #endif

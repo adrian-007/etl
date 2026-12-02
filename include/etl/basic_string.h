@@ -61,7 +61,7 @@ SOFTWARE.
   #include <ostream>
 #endif
 
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 //*****************************************************************************
 ///\defgroup basic_string basic_string
@@ -3203,6 +3203,6 @@ namespace etl
 #endif
 } // namespace etl
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif

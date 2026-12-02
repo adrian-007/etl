@@ -55,7 +55,7 @@ SOFTWARE.
   #include <algorithm>
 #endif
 
-#include "minmax_push.h"
+#include "math_macros_push.h"
 
 #if defined(ETL_COMPILER_KEIL)
   #pragma diag_suppress 1300
@@ -3690,6 +3690,6 @@ namespace etl
 
 } // namespace etl
 
-#include "minmax_pop.h"
+#include "math_macros_pop.h"
 
 #endif

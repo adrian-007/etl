@@ -32,6 +32,8 @@ SOFTWARE.
   #error DO NOT DIRECTLY INCLUDE THIS FILE. USE CHRONO.H
 #endif
 
+#include "../math_macros_push.h"
+
 namespace etl
 {
   namespace chrono
@@ -337,3 +339,5 @@ namespace etl
   } // namespace literals
 } // namespace etl
 #endif
+
+#include "../math_macros_pop.h"

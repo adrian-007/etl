@@ -39,6 +39,8 @@ SOFTWARE.
 
 #include <string.h>
 
+#include "../math_macros_push.h"
+
 namespace etl
 {
   namespace chrono
@@ -847,3 +849,5 @@ namespace etl
   } // namespace literals
 } // namespace etl
 #endif
+
+#include "../math_macros_pop.h"

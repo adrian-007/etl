@@ -3700,8 +3700,8 @@
     <ClInclude Include="..\..\include\etl\mutex\mutex_std.h" />
     <ClInclude Include="..\..\include\etl\packet.h" />
     <ClInclude Include="..\..\include\etl\permutations.h" />
-    <ClInclude Include="..\..\include\etl\private\minmax_pop.h" />
-    <ClInclude Include="..\..\include\etl\private\minmax_push.h" />
+    <ClInclude Include="..\..\include\etl\private\math_macros_pop.h" />
+    <ClInclude Include="..\..\include\etl\private\math_macros_push.h" />
     <ClInclude Include="..\..\include\etl\profiles\arduino_arm.h" />
     <ClInclude Include="..\..\include\etl\profiles\armv5.h" />
     <ClInclude Include="..\..\include\etl\profiles\armv5_no_stl.h" />

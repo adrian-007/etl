@@ -41,6 +41,8 @@ SOFTWARE.
 #include "type_traits.h"
 #include "private/ranges_mini_variant.h"
 
+#include "private/math_macros_push.h"
+
 #if ETL_USING_CPP17
 
 namespace etl
@@ -6244,5 +6246,7 @@ namespace etl
 } // namespace etl
 
 #endif
+
+#include "private/math_macros_pop.h"
 
 #endif

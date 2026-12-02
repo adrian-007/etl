@@ -39,7 +39,7 @@ SOFTWARE.
 
 #include <ctype.h>
 
-#include "private/minmax_push.h"
+#include "private/math_macros_push.h"
 
 #if ETL_HAS_CHAR8_T
 namespace etl
@@ -768,6 +768,6 @@ namespace etl
 } // namespace etl
 #endif
 
-#include "private/minmax_pop.h"
+#include "private/math_macros_pop.h"
 
 #endif
